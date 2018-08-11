@@ -27,3 +27,4 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 0b**11111**00001**00111**00100**00100**
 
+![katakana a](https://github.com/SaitoYutaka/microbit-KATAKANA/blob/master/img/doc000.png)
